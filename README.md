@@ -49,3 +49,11 @@ proof — always verify with bank/official app.
 
 Next.js 15, React 19, JavaScript. No database; progress in browser localStorage.
 Screenshots are analysed in memory, not stored.
+
+## v2 Interactive Upgrade (23 Dec 2026)
+- Premium animated UI, dark/light mode, elderly large-text mode
+- Gamification: XP, levels, day streak, badges, local leaderboard
+- Interactive scammer-chat typing simulation in every scenario
+- Spot the Red Flags tap game (+XP)
+- Animated risk gauge, confetti certificate
+- Mobile responsive

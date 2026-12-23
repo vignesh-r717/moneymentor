@@ -1,0 +1,1 @@
+{"name":"moneymentor","version":"1.0.0","private":true,"description":"MoneyMentor - Financial Fraud Awareness Simulator. Practise the scam safely today, so a real scam fails tomorrow.","scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"next":"^15.3.0","react":"^19.0.0","react-dom":"^19.0.0"},"engines":{"node":">=18.18"}}
